@@ -64,9 +64,7 @@ SQLite · MongoDB · MySQL · Git · GitHub
 
 ## 🤝 Let's Connect
 
-- LinkedIn: [Connect with me](YOUR_LINKEDIN_URL)
-- Email: [Get in touch](mailto\:YOUR_EMAIL)
-- GitHub: [@codeX-pratik](https://github.com/codeX-pratik)
+\<p align="center">   \<a href="[https://www.linkedin.com/in/pratik-kumar-muduli-a47190258/](https://www.linkedin.com/in/pratik-kumar-muduli-a47190258/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" alt="LinkedIn" />   \</a>   \<a href="[https://github.com/codeX-pratik](https://github.com/codeX-pratik)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge\&logo=github)" alt="GitHub" />   \</a>   \<a href="mailto\:YOUR_EMAIL">     \<img src="[https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge\&logo=gmail)" alt="Email" />   \</a> \</p>
 
 ---
 
