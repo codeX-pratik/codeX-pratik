@@ -2,11 +2,11 @@
 
 ### Computer Science Graduate | Aspiring AI/ML Engineer | Software Developer
 
-I'm a Computer Science graduate exploring the world of Artificial Intelligence and Machine Learning while building practical software applications.
+I'm a Computer Science graduate building practical software across **AI/ML** and **full-stack web development**.
 
-I enjoy learning by building projects, experimenting with new technologies, and understanding how things work under the hood.
+I enjoy learning by building from scratch, experimenting with new technologies, and understanding how things work under the hood.
 
-Currently exploring Machine Learning, Deep Learning, Computer Vision, and Large Language Models while continuing to improve my software development skills.
+Currently exploring **Machine Learning, Deep Learning, Computer Vision, and Large Language Models** while continuing to improve my software development skills.
 
 ---
 
@@ -23,23 +23,47 @@ Currently exploring Machine Learning, Deep Learning, Computer Vision, and Large 
 
 ---
 
-## 💻 Technologies & Tools
+## 🛠️ Top Skills
 
 **Programming Languages**
 
-Python · Java · JavaScript · TypeScript · C++
+<p align="left">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+</p>
 
 **AI / Machine Learning**
 
-Scikit-learn · XGBoost · SHAP · OpenCV · ONNX Runtime
+<p align="left">
+  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn" />
+  <img src="https://img.shields.io/badge/XGBoost-189AB4?style=for-the-badge" alt="XGBoost" />
+  <img src="https://img.shields.io/badge/SHAP-5B2C6F?style=for-the-badge" alt="SHAP" />
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV" />
+  <img src="https://img.shields.io/badge/ONNX%20Runtime-005CED?style=for-the-badge&logo=onnx&logoColor=white" alt="ONNX Runtime" />
+</p>
 
 **Web Development**
 
-React · Next.js · FastAPI · Node.js · Tailwind CSS
+<p align="left">
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+</p>
 
 **Databases & Tools**
 
-SQLite · MongoDB · MySQL · Git · GitHub
+<p align="left">
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</p>
 
 ---
 
@@ -51,19 +75,6 @@ SQLite · MongoDB · MySQL · Git · GitHub
 - Large Language Models (LLMs) and RAG
 - Embeddings, vector databases, and semantic search
 - Model evaluation and deployment
-
----
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=codeX-pratik&show_icons=true&theme=github_dark&hide_border=true" height="165" alt="Pratik's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=codeX-pratik&layout=compact&theme=github_dark&hide_border=true" height="165" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=codeX-pratik&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
-</p>
 
 ---
 
